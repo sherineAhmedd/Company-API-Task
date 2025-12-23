@@ -1,0 +1,11 @@
+E:\nanoca\.Net\Projects\Task\Domain\bin\Debug\net8.0\Domain.deps.json
+E:\nanoca\.Net\Projects\Task\Domain\bin\Debug\net8.0\Domain.dll
+E:\nanoca\.Net\Projects\Task\Domain\bin\Debug\net8.0\Domain.pdb
+E:\nanoca\.Net\Projects\Task\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\nanoca\.Net\Projects\Task\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+E:\nanoca\.Net\Projects\Task\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+E:\nanoca\.Net\Projects\Task\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+E:\nanoca\.Net\Projects\Task\Domain\obj\Debug\net8.0\Domain.dll
+E:\nanoca\.Net\Projects\Task\Domain\obj\Debug\net8.0\refint\Domain.dll
+E:\nanoca\.Net\Projects\Task\Domain\obj\Debug\net8.0\Domain.pdb
+E:\nanoca\.Net\Projects\Task\Domain\obj\Debug\net8.0\ref\Domain.dll
