@@ -104,7 +104,9 @@ json
 ---
 
 ## 🌐 API Endpoints
+## 📄 Notes
 
+* I added post methods for employees, customers, orders to test and apply validation (extra step)
 ### 1️⃣ Get All Employees
 
 *GET* /api/employees
